@@ -1,0 +1,123 @@
+{
+  "processed_manifest_sha256": "487243f633aad63ff4528db49154074d7f9e153f1749755c6c11fd1b82271a99",
+  "labels": [
+    "Enjoyment",
+    "Sadness",
+    "Anger",
+    "Fear",
+    "Disgust",
+    "Surprise",
+    "Other"
+  ],
+  "selected_preprocessing": "P0",
+  "text_column": "text_P0",
+  "selected_model_on_validation": "logistic",
+  "primary_scale": {
+    "dummy": "maxabs",
+    "logistic": "no_scale",
+    "random_forest": "maxabs",
+    "xgboost": "maxabs"
+  },
+  "seed": 42,
+  "cv_folds": 5,
+  "random_search_trials": 12,
+  "xgboost_sample_weight": "balanced",
+  "best_parameters": {
+    "logistic": {
+      "maxabs": {
+        "model__C": 10.0,
+        "model__class_weight": "balanced",
+        "tfidf__min_df": 1
+      },
+      "no_scale": {
+        "model__C": 10.0,
+        "model__class_weight": "balanced",
+        "tfidf__min_df": 1
+      }
+    },
+    "random_forest": {
+      "maxabs": {
+        "model__class_weight": "balanced_subsample",
+        "model__max_features": 0.0025,
+        "tfidf__binary": true,
+        "tfidf__norm": null,
+        "tfidf__use_idf": false
+      }
+    },
+    "xgboost": {
+      "maxabs": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 300,
+        "model__max_depth": 5,
+        "model__learning_rate": 0.1,
+        "model__colsample_bytree": 1.0
+      }
+    }
+  },
+  "matrix_stats": {
+    "train": {
+      "rows": 5542,
+      "features": 46481,
+      "density": 0.0005617635517571503,
+      "zero_vectors": 0
+    },
+    "validation": {
+      "rows": 686,
+      "features": 46481,
+      "density": 0.0004319455148387225,
+      "zero_vectors": 0
+    }
+  },
+  "metrics_file_sha256": "78cd8a989dab687c6144e8a14bcc69f764825a57e61044dff35de445e4011e7c",
+  "ablation_file_sha256": "f3288ed16638bec2dd48ad6584e1577893257bf75a95e2c55c80fc2a565163ba",
+  "model_files": [
+    {
+      "model": "dummy",
+      "scale": "maxabs",
+      "file": "dummy_maxabs.joblib",
+      "sha256": "ec5efa8acebd9387a1bf32509309ca5eaa5515ad1bafb9d1cb7e1619ec594cd8"
+    },
+    {
+      "model": "logistic",
+      "scale": "maxabs",
+      "file": "logistic_maxabs.joblib",
+      "sha256": "248f616717f1bdcd158c243391282c6e292e132b9a52f7927cd62c969e064272"
+    },
+    {
+      "model": "logistic",
+      "scale": "no_scale",
+      "file": "logistic_no_scale.joblib",
+      "sha256": "e1e5c6a78f1a927bfaa73c6faf8993d16d879a3f31788c45c108277659f123a9"
+    },
+    {
+      "model": "random_forest",
+      "scale": "maxabs",
+      "file": "random_forest_maxabs.joblib",
+      "sha256": "d75d99d2b309508a832015bdf394c0db187bdeb47995c4be93386138f7dc43cf"
+    },
+    {
+      "model": "random_forest",
+      "scale": "no_scale",
+      "file": "random_forest_no_scale.joblib",
+      "sha256": "cdebb361edc52ea05264432a976ce1fa19faea68703e75d6159fc27c950eb3f4"
+    },
+    {
+      "model": "xgboost",
+      "scale": "maxabs",
+      "file": "xgboost_maxabs.joblib",
+      "sha256": "53119469628348874ae20c23fa61ae564b85f649571935091bbc20a770edafc2"
+    },
+    {
+      "model": "xgboost",
+      "scale": "no_scale",
+      "file": "xgboost_no_scale.joblib",
+      "sha256": "c627d75d748530728543ade4a355eb42b3851daf3cd3d7ecd14e8d4722f49e62"
+    }
+  ],
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.3.0",
+    "numpy": "2.4.4",
+    "joblib": "1.5.3"
+  }
+}

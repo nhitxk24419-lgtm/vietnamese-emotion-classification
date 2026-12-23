@@ -1,0 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+Data/dataset/raw/*.csv
+Data/dataset/processed/train.csv
+Data/dataset/processed/validation.csv
+Data/dataset/processed/test.csv
+Data/dataset/processed/dropped_rows.csv

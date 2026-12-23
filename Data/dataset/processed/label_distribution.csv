@@ -1,0 +1,8 @@
+label,train,validation,test
+Enjoyment,1558,214,193
+Sadness,947,86,116
+Anger,391,49,40
+Fear,316,31,46
+Disgust,1069,135,131
+Surprise,241,30,37
+Other,1020,141,129

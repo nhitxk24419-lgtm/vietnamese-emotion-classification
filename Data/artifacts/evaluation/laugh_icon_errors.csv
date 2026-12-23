@@ -1,0 +1,2 @@
+test_rows_with_laugh_icon,actual_enjoyment,actual_other_labels,predicted_enjoyment_when_not,accuracy_on_rows_with_icon,accuracy_on_rows_without_icon
+141,67,74,28,0.5886524822695035,0.6152450090744102

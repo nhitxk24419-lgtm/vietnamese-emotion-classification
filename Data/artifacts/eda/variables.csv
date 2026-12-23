@@ -1,0 +1,5 @@
+Biến,Kiểu,Vai trò,Ý nghĩa,Số giá trị khác nhau,Ô trống,Ví dụ
+dataset,chuỗi (object),metadata,"Tên bộ dữ liệu, hằng số cho mọi dòng",1,0,UIT-VSMEC
+type,chuỗi (object),chia tập,Tập gốc do tác giả chia sẵn: train / dev / test,3,0,train
+Sentence,chuỗi (object),đầu vào X,Câu bình luận Facebook (đã viết thường),6921,0,cho đáng đời con quỷ . về nhà lôi con nhà mày ra mà đánh 😡
+Emotion,chuỗi (object),mục tiêu y,"Nhãn cảm xúc do người gán, theo 6 cảm xúc cơ bản của Ekman cộng nhãn Other",7,0,Disgust

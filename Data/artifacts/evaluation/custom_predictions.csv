@@ -1,0 +1,10 @@
+câu,nhãn kỳ vọng,dự đoán,top-3 (xác suất),đúng kỳ vọng,P0
+"phim hay quá trời luôn, xem mà cười muốn xỉu =))",Enjoyment,Enjoyment,"Enjoyment 0.98, Sadness 0.01, Surprise 0.01",True,"phim hay quá trời luôn , xem mà cười muốn xỉu emoticon_cuoi"
+"nghe tin mà buồn ghê, thương bé quá 😭",Sadness,Sadness,"Sadness 0.91, Enjoyment 0.03, Fear 0.03",True,"nghe tin mà buồn ghê , thương bé quá emoji_loudly_crying_face"
+"đồ khốn nạn, làm ăn kiểu gì vậy hả",Anger,Anger,"Anger 0.93, Disgust 0.03, Other 0.02",True,"đồ khốn nạn , làm ăn kiểu gì vậy hả"
+tối nay ở nhà một mình sợ quá mọi người ơi,Fear,Fear,"Fear 0.59, Sadness 0.20, Enjoyment 0.12",True,tối nay ở nhà một mình sợ quá mọi người ơi
+"nhìn cái mặt là thấy ghét, ngu mà bày đặt dạy đời",Disgust,Disgust,"Disgust 0.98, Anger 0.01, Sadness 0.01",True,"nhìn cái mặt là thấy ghét , ngu mà bày đặt dạy đời"
+"ủa thật luôn hả, không ngờ luôn á",Surprise,Surprise,"Surprise 0.99, Anger 0.00, Sadness 0.00",True,"ủa thật luôn hả , không ngờ luôn á"
+cho mình hỏi shop còn size m không ạ,Other,Other,"Other 0.56, Sadness 0.16, Anger 0.11",True,cho mình hỏi shop còn size m không ạ
+món này không ngon chút nào,Disgust,Enjoyment,"Enjoyment 0.38, Other 0.25, Disgust 0.23",False,món này không ngon chút nào
+"giỏi quá ha, làm vậy mà cũng nghĩ ra :))",Disgust,Surprise,"Surprise 0.77, Enjoyment 0.11, Disgust 0.07",False,"giỏi quá ha , làm vậy mà cũng nghĩ ra emoticon_cuoi"

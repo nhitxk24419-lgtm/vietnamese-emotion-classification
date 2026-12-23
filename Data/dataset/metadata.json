@@ -1,0 +1,85 @@
+{
+  "dataset": "UIT-VSMEC",
+  "source": {
+    "repository_url": "https://huggingface.co/datasets/visolex/UIT-VSMEC",
+    "download_url": "https://huggingface.co/datasets/visolex/UIT-VSMEC/resolve/57e72593e9e89c66721008fb2f74c2ec4edfb7a1/VSMEC.csv",
+    "revision": "57e72593e9e89c66721008fb2f74c2ec4edfb7a1",
+    "downloaded_at": "2026-11-15T17:47:46+07:00"
+  },
+  "raw_file": {
+    "path": "raw/VSMEC.csv",
+    "format": "CSV",
+    "encoding": "UTF-8",
+    "bytes": 686761,
+    "sha256": "4c4e185bbce0d18103ef13bd0fe355cf9590ab9720d131988d54b0a6c5e6a927"
+  },
+  "schema": [
+    {
+      "name": "dataset",
+      "csv_type": "text",
+      "role": "metadata"
+    },
+    {
+      "name": "type",
+      "csv_type": "text",
+      "role": "original_split"
+    },
+    {
+      "name": "Sentence",
+      "csv_type": "text",
+      "role": "text"
+    },
+    {
+      "name": "Emotion",
+      "csv_type": "text",
+      "role": "target"
+    }
+  ],
+  "validation": {
+    "expected_row_count": 6927,
+    "actual_row_count": 6927,
+    "matches_expected_row_count": true,
+    "required_columns_present": true,
+    "unexpected_label_or_split_rows": 0,
+    "blank_or_whitespace_only_by_column": {
+      "dataset": 0,
+      "type": 0,
+      "Sentence": 0,
+      "Emotion": 0
+    },
+    "original_split_values": [
+      "train",
+      "dev",
+      "test"
+    ],
+    "split_name_mapping": {
+      "train": "train",
+      "dev": "validation",
+      "test": "test"
+    },
+    "emotion_labels": [
+      "Enjoyment",
+      "Sadness",
+      "Anger",
+      "Fear",
+      "Disgust",
+      "Surprise",
+      "Other"
+    ]
+  },
+  "rows_by_original_split": {
+    "train": 5548,
+    "dev": 686,
+    "test": 693
+  },
+  "rows_by_emotion": {
+    "Enjoyment": 1965,
+    "Sadness": 1149,
+    "Anger": 480,
+    "Fear": 395,
+    "Disgust": 1338,
+    "Surprise": 309,
+    "Other": 1291
+  },
+  "label_distribution_file": "label_distribution.csv"
+}

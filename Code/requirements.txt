@@ -1,0 +1,13 @@
+pandas==3.0.1
+pyarrow==23.0.1
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.3.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+matplotlib==3.10.8
+underthesea==9.5.0
+emoji==2.16.0
+ipykernel==6.29.5
+nbconvert==7.17.0

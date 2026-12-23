@@ -1,0 +1,44 @@
+{
+  "source_sha256": "4c4e185bbce0d18103ef13bd0fe355cf9590ab9720d131988d54b0a6c5e6a927",
+  "raw_rows": 6927,
+  "kept_rows": 6920,
+  "removed_rows": 7,
+  "labels": [
+    "Enjoyment",
+    "Sadness",
+    "Anger",
+    "Fear",
+    "Disgust",
+    "Surprise",
+    "Other"
+  ],
+  "variants": [
+    "P0",
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "splits": {
+    "train": {
+      "file": "train.csv",
+      "rows": 5542,
+      "sha256": "49afd5584899225fd17af13c55bf04c76d77ea0d28ac7aac313f33dceeef5b56"
+    },
+    "validation": {
+      "file": "validation.csv",
+      "rows": 686,
+      "sha256": "3c2e4fc48b10ba7b59904a3cb97900308aba4648aaba07167d2a3174c5c9b766"
+    },
+    "test": {
+      "file": "test.csv",
+      "rows": 692,
+      "sha256": "21cb09995367453877712e3c5fbe91f4cee167c1b28aa6831e6e092ea0001824"
+    }
+  },
+  "versions": {
+    "pandas": "3.0.1",
+    "emoji": "2.16.0",
+    "underthesea": "9.5.0"
+  }
+}

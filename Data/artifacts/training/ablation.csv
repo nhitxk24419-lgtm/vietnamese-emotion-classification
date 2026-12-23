@@ -1,0 +1,5 @@
+model,variant,description,cv_macro_f1_mean,cv_macro_f1_std,validation_macro_f1
+logistic,no_scale_reuse_maxabs_params,Bỏ MaxAbs nhưng giữ siêu tham số tối ưu của nhánh MaxAbs (đối chứng cũ),0.5505413237938104,0.010395371001652047,0.5561467348976439
+xgboost,without_class_weights,Cùng tham số tối ưu nhưng không gán trọng số cân bằng lớp,0.5045303696408802,0.019613053122270123,0.47906074525541975
+random_forest,best_tfidf_l2,Cấu hình tốt nhất trong nhóm biểu diễn tfidf_l2,0.523190777924017,0.007898378286677896,
+random_forest,best_binary,Cấu hình tốt nhất trong nhóm biểu diễn binary,0.5256515153141011,0.012664010605152893,

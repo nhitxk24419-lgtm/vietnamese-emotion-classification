@@ -1,0 +1,40 @@
+{
+  "processed_manifest_sha256": "487243f633aad63ff4528db49154074d7f9e153f1749755c6c11fd1b82271a99",
+  "analysis_split": "train",
+  "kruskal_length": {
+    "H": 200.75444866258837,
+    "p": 1.3110474688136836e-40,
+    "epsilon_squared": 0.03518598891826348
+  },
+  "label_split_chi2": {
+    "chi2": 17.000912706797987,
+    "dof": 12,
+    "p": 0.14956298026737114
+  },
+  "files": {
+    "emoji_by_label.csv": "672147a808aa7ea37fd24227ad41c78725857655a350810bd04455b8f358dfd5",
+    "feature_association.csv": "71b4ded087fd64cfcd8fda9cd6f2cdd790d99c3aeeeefd94af15e0d07f28d7f5",
+    "fig1_label_distribution.png": "d4cc0644cee9d7339d9f8564211566ae3bfcb3e7d964dcffe7e6449fcaf243a2",
+    "fig2_length.png": "f9c99bea82a7fb3ba385fbe643864fe1ac6244aa9a6ec9e10a18b36ce335d874",
+    "fig3_signal_rates.png": "18e0fbe16a1510694040c82765988de46d311dd125aacfa78cf985a9bdd51683",
+    "fig4_emoji.png": "7f323dc9f05c89f8a290bffcf5f117bdd1bef1327bbec4bacde587648aad80df",
+    "fig5_top_words.png": "0400cfd29dbf52640640a23bc4bddb618acd102f2952fe6d69262519d2668367",
+    "fig6_label_overlap.png": "d4e795d996d387af52b815198345e973d92bf8f5874ab2edfb264292f02a13b0",
+    "fig7_zipf.png": "27c60829b287e2e8dde9782be71bddeff50642e1a718268fd976cc9ab3a0f365",
+    "fig8_spearman.png": "5a8ece5a7d4b934e75ee288827b1bec7839e26877252289adc6e7097f25cb18f",
+    "label_by_split.csv": "9d2cdcbf3df38b8cec181d98c1ef0bbf6ee1110995a8c50377f1c9db79cd2a66",
+    "label_overlap.csv": "fa3553cfc17cc6c077944fa94ed96db76c720808b23d1056a8a01bb048cb4d53",
+    "length_stats.csv": "d5cc0d8c9ee7aab4098716fa6161e47842ff42748d993d9cb0491eb94984493d",
+    "oov.csv": "32a246ec6d8819c3aa799f37c997548aa3fbe6496f2d3d477f894625f34f0cb4",
+    "signal_rates.csv": "3b8e6e6b3ff0e730af9be852ed19b68146e3f917c2a254340510c08cc6d55fab",
+    "spearman.csv": "2d5e5d49f89ce13912ed7c549001d2e66277d43b3ae88c883f9e713e80798f85",
+    "top_words.csv": "9b19bef4a65d0c6bc36134e1bfc1bc94c0f98fc5a03d83ae700bcaf42a6966f8",
+    "variables.csv": "36d20d9f216fb91546635359a978dca1fa74c631961999558a820ba3babccb6d"
+  },
+  "versions": {
+    "pandas": "3.0.1",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

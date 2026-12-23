@@ -1,0 +1,32 @@
+{
+  "training_manifest_sha256": "74f059298699050527a12a0c04c471a614eaf256f55ae3092077f8662527de4f",
+  "test_sha256": "21cb09995367453877712e3c5fbe91f4cee167c1b28aa6831e6e092ea0001824",
+  "test_rows": 692,
+  "selected_on_validation": "logistic",
+  "selected_scale": "no_scale",
+  "highest_macro_f1_on_test": "logistic",
+  "test_macro_f1": 0.5980370329244318,
+  "bootstrap_rounds": 2000,
+  "files": {
+    "all_model_metrics.csv": "9265a132f7e46e64e6d0211b1c88570a1db269b6698d804913b52e18fad09512",
+    "bootstrap_ci.csv": "d19b1b0235657046bccc6d3be8db2249f28875d38b13a7077df2d874ebf3dfa1",
+    "confusion_matrices.csv": "2782eab44ee321d360a4bd92132f54f8ab98e17b45041b5a14e50642835926b3",
+    "confusion_matrices.png": "275222578d584364ca208eff3c1c7f6b5e082e67791837bea1f8e55912d8c71d",
+    "custom_predictions.csv": "0f283fb39fee63a508597837c858214b0ee1740525238c9abc29c33518648f05",
+    "error_examples.csv": "5610e34e461af296c13fa4bc73baf2ea2683ea24e9809687c110eee8d035614f",
+    "laugh_icon_errors.csv": "4fbcfd0f4e94145bfb4c91a622abca75db976aa2f790fa515b9c7542b5639c98",
+    "logistic_top_features.csv": "be6669607e1bd4e299dfc07acf379ef7117d19489dfbee5d1238dc2b9e6cba62",
+    "logistic_top_features.png": "ed790a17158742085d02db0d87796a5ce9eed54b36c1e1af5dca08ddba3c15de",
+    "model_comparison.csv": "de4f222e730d284540cbfa632d1c7c6b525686c6315119e53b4b706922021384",
+    "model_costs.csv": "f514c2d47912bb86681ffc2d7685aec38a2e8084cd471f1e2f282ef9b82fda76",
+    "paired_differences.csv": "1b3ed5de4dd78da1ebeadf957aa04e83b3f415e35c3f2026838033f6f98b9210",
+    "per_class_metrics.csv": "3341253ece55e48b40d77ce0e3038bff612b6b3a5dbc58cacdc9929fde9fb90e",
+    "scale_comparison.csv": "ce03118ad7030d7ccb1723713ed7f723d8810cae07fddded44d6a3e9d7dfb5e0",
+    "test_predictions.csv": "e8bbf9456293516ca6ed7a188250af6621939b27ba02a2b7eb877c17cfb50b3c",
+    "top_features_by_model.csv": "f455841f5d1bec38fb748a7f22af94a1f29d112aace865129071a85c5bab2ce5",
+    "walkthrough_logistic_contributions.csv": "fea90ebaaae98ed5fa0aee1b996f299dca842dbb86b2f954503a61057b66e6c5",
+    "walkthrough_logistic_scores.csv": "a6651c6e3ad06af5851b189e9a72e6ba0f678947414ffa3fbd3cd91acde096f1",
+    "walkthrough_models.csv": "65b11bd8c38b8fd1bf7a2aba60f4e7501850c0f2dc4e5ffea3721c525d59c477",
+    "walkthrough_tfidf.csv": "d84a3c4832a07108d216ca7f372fdbd05885dc6c08c3abbfee6550c19aeb339a"
+  }
+}
